@@ -3,136 +3,161 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AutoVista by Ahmad - Buy & Sell Cars in Pakistan</title>
+<title>AutoVista LUXURY by Ahmad - Supercars Worldwide</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f1f5f9;color:#111}
-header{background:#0f172a;color:#fff;padding:15px;text-align:center;position:sticky;top:0;z-index:99}
-header h1{font-size:30px} header h1 span{color:#facc15}
-header p{font-size:12px;opacity:.8}
-nav{background:#1e293b;padding:10px;text-align:center}
-nav a{color:#fff;text-decoration:none;margin:0 10px;font-size:13px;font-weight:bold}
-.hero{background:linear-gradient(135deg,#0f172a,#2563eb);color:#fff;padding:40px 15px;text-align:center}
-.hero h2{font-size:32px;line-height:1.2}
-.hero p{margin:15px 0 20px;opacity:.9}
-.hero a{background:#facc15;color:#000;padding:13px 25px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
-.search{background:#fff;margin:-18px 15px 10px;padding:15px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.12)}
-.search input,.search select{width:100%;padding:12px;margin-bottom:8px;border:1px solid #ddd;border-radius:10px}
-.search button{width:100%;background:#0f172a;color:#fff;padding:12px;border:none;border-radius:10px;font-weight:bold}
+body{background:#0a0a0a;color:#fff;overflow-x:hidden}
+header{background:#000;color:#fff;padding:15px;text-align:center;position:sticky;top:0;z-index:99;border-bottom:2px solid #d4af37;animation:slideDown .7s ease}
+header h1{font-size:32px;letter-spacing:2px;animation:glow 2s infinite} header h1 span{color:#d4af37}
+header p{font-size:12px;color:#d4af37}
+nav{background:#111;padding:10px;text-align:center}
+nav a{color:#d4af37;text-decoration:none;margin:0 8px;font-size:13px;font-weight:bold}
+.ticker{background:#d4af37;color:#000;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:bold;font-size:14px;border-bottom:2px solid #fff}
+.ticker span{display:inline-block;padding-left:100%;animation:marquee 15s linear infinite}
+.hero{background:linear-gradient(270deg,#000,#1a1a00,#000,#111);background-size:400% 400%;color:#fff;padding:45px 15px;text-align:center;animation:gradientMove 6s ease infinite}
+.hero h2{font-size:34px;line-height:1.2;animation:zoomIn .8s ease}
+.hero h2 span{color:#d4af37;animation:glow 2s infinite}
+.hero p{margin:15px 0 20px;opacity:.9;animation:fadeIn 1.2s ease}
+.hero a{background:#d4af37;color:#000;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;animation:pulse 1.5s infinite;box-shadow:0 0 20px #d4af37}
+.search{background:#1a1a1a;margin:-18px 15px 10px;padding:15px;border-radius:15px;border:1px solid #d4af37;animation:slideUp .8s ease}
+.search input,.search select{width:100%;padding:12px;margin-bottom:8px;border:1px solid #333;border-radius:10px;background:#222;color:#fff}
+.search button{width:100%;background:#d4af37;color:#000;padding:12px;border:none;border-radius:10px;font-weight:bold;animation:shake 3s infinite}
 .section{padding:15px}
-.section h3{font-size:23px;margin-bottom:15px}
+.section h3{font-size:24px;margin-bottom:5px;color:#d4af37}
+.section p{font-size:13px;opacity:.7;margin-bottom:15px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08)}
-.card img{width:100%;height:140px;object-fit:cover}
+.card{background:#1a1a1a;border-radius:15px;overflow:hidden;border:1px solid #333;transition:.3s;animation:fadeUp .8s ease}
+.card:hover{transform:translateY(-8px) scale(1.02);border-color:#d4af37;box-shadow:0 15px 35px rgba(212,175,55,.4)}
+.card img{width:100%;height:150px;object-fit:cover;transition:.5s}
+.card:hover img{transform:scale(1.1) rotate(1deg)}
 .card-body{padding:12px}
-.card-body h4{font-size:16px}
-.card-body p{font-size:13px;color:#666;margin:5px 0}
-.price{color:#16a34a;font-weight:bold;font-size:17px}
-.old{color:#999;text-decoration:line-through;font-size:13px;margin-left:5px}
-.btn{display:block;text-align:center;background:#16a34a;color:#fff;padding:11px;border-radius:10px;text-decoration:none;margin-top:8px;font-weight:bold}
-.btn2{background:#0f172a}
-.badge{background:#facc15;color:#000;font-size:11px;padding:3px 8px;border-radius:20px;font-weight:bold}
-.box{background:#fff;margin:10px 15px;padding:18px;border-radius:15px}
-.box h3{margin-bottom:10px}
-.box p,.box li{font-size:14px;line-height:1.6}
-.box input,.box textarea,.box select{width:100%;padding:12px;margin-bottom:10px;border:1px solid #ddd;border-radius:10px}
-.box button{width:100%;background:#16a34a;color:#fff;padding:13px;border:none;border-radius:10px;font-weight:bold;font-size:16px}
-.review{background:#fff;border-left:4px solid #facc15;padding:12px;margin-bottom:10px;border-radius:10px}
-footer{background:#0f172a;color:#fff;text-align:center;padding:25px 15px}
-footer a{color:#facc15;text-decoration:none;font-weight:bold}
-.float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 5px 15px rgba(0,0,0,.3)}
+.card-body h4{font-size:16px;color:#fff}
+.card-body p{font-size:13px;color:#aaa;margin:5px 0}
+.price{color:#d4af37;font-weight:bold;font-size:19px;animation:priceGlow 2s infinite;display:inline-block}
+.btn{display:block;text-align:center;background:#d4af37;color:#000;padding:11px;border-radius:10px;text-decoration:none;margin-top:8px;font-weight:bold}
+.btn2{background:#fff;color:#000}
+.badge{background:#d4af37;color:#000;font-size:11px;padding:3px 8px;border-radius:20px;font-weight:bold;display:inline-block;animation:bounce 1.5s infinite}
+.box{background:#1a1a1a;margin:10px 15px;padding:18px;border-radius:15px;border:1px solid #333}
+.box h3{margin-bottom:10px;color:#d4af37}
+.box p,.box li{font-size:14px;line-height:1.6;color:#ddd}
+.box input,.box textarea,.box select{width:100%;padding:12px;margin-bottom:10px;border:1px solid #333;border-radius:10px;background:#222;color:#fff}
+.box button{width:100%;background:#d4af37;color:#000;padding:13px;border:none;border-radius:10px;font-weight:bold;font-size:16px;animation:pulse 2s infinite}
+.review{background:#222;border-left:4px solid #d4af37;padding:12px;margin-bottom:10px;border-radius:10px}
+footer{background:#000;color:#fff;text-align:center;padding:25px 15px;border-top:2px solid #d4af37}
+footer a{color:#d4af37;text-decoration:none;font-weight:bold}
+.float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 5px 20px rgba(0,0,0,.5);animation:floatBtn 2s infinite;z-index:99}
+.car-emoji{font-size:40px;display:block;animation:drive 3s ease-in-out infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@keyframes gradientMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes glow{0%,100%{text-shadow:0 0 5px #d4af37}50%{text-shadow:0 0 20px #d4af37,0 0 30px #d4af37}}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.07)}100%{transform:scale(1)}}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes shake{0%,90%,100%{transform:translateX(0)}92%{transform:translateX(-3px)}94%{transform:translateX(3px)}96%{transform:translateX(-2px)}98%{transform:translateX(2px)}}
+@keyframes floatBtn{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes drive{0%,100%{transform:translateX(-10px)}50%{transform:translateX(10px)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideDown{from{transform:translateY(-30px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes slideUp{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes zoomIn{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes priceGlow{0%,100%{text-shadow:0 0 0 #d4af37}50%{text-shadow:0 0 12px #d4af37}}
 @media(max-width:550px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
-<header><h1>AUTO<span>VISTA</span></h1><p>By Ahmad | Trusted Cars | Faisalabad, Pakistan</p></header>
-<nav><a href="#cars">Cars</a><a href="#sell">Sell Car</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<header><h1>AUTO<span>VISTA</span> LUXURY</h1><p>By Ahmad | Supercars Worldwide | Dubai • London • USA • Pakistan</p></header>
+<nav><a href="#cars">Luxury Cars</a><a href="#sell">Sell Car</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+
+<div class="ticker"><span>⭐ AHMAD AUTOVISTA ⭐ 📞 0301-9485263 📞 LAMBORGHINI • FERRARI • ROLLS ROYCE • BENTLEY • PORSCHE • McLAREN • WORLDWIDE DELIVERY • CALL AHMAD NOW - 0301-9485263 ⭐ AHMAD AUTOVISTA ⭐</span></div>
 
 <div class="hero">
-<h2>Find Your Dream Car<br>At Best Price</h2>
-<p>Hi, I am Ahmad. Buy & Sell New and Used Cars in Pakistan. 100% Verified Cars, Easy Process, Home Delivery.</p>
+<span class="car-emoji">🏎️💨</span>
+<h2>Drive Your Dream<br><span>Luxury Supercar</span></h2>
+<p>Hi, I am Ahmad. World's Most Expensive & Luxury Cars. Worldwide Delivery. 100% Verified, Full History Checked.</p>
 <a href="https://wa.me/923019485263">Chat with Ahmad on WhatsApp →</a>
-<p style="margin-top:12px;font-size:13px">⭐ 4.9 Rating | 500+ Happy Customers | Faisalabad</p>
+<p style="margin-top:12px;font-size:13px">⭐ 5.0 Rating | 1000+ VIP Clients | Dubai - London - New York - Faisalabad</p>
 </div>
 
 <div class="search">
-<input type="text" placeholder="Search Car - Corolla, Civic, Alto...">
-<select><option>Select City</option><option>Faisalabad</option><option>Lahore</option><option>Karachi</option><option>Islamabad</option></select>
-<select><option>Select Budget</option><option>Under 30 Lakh</option><option>30 - 60 Lakh</option><option>60 Lakh +</option></select>
-<button>Search Cars</button>
+<input type="text" placeholder="Search Luxury Car - Lamborghini, Ferrari, Rolls Royce...">
+<select><option>Select Car</option><option>Lamborghini Huracan</option><option>Ferrari 488 GTB</option><option>Rolls Royce Phantom</option><option>Bentley Continental GT</option><option>Porsche 911 Turbo S</option><option>McLaren 720S</option><option>Range Rover Autobiography</option><option>Mercedes G63 AMG</option></select>
+<select><option>Select Price</option><option>$100,000 - $250,000</option><option>$250,000 - $500,000</option><option>$500,000 - $1,000,000</option><option>$1,000,000 +</option></select>
+<button>🔍 Search Luxury Cars</button>
 </div>
 
 <div class="section" id="cars">
-<h3>🔥 Featured Cars - Fresh Stock</h3>
+<h3>💎 Ultra Luxury Collection</h3>
+<p>Only for VIP Clients - Worldwide Shipping Available</p>
 <div class="grid">
 
-<div class="card"><img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=80"><div class="card-body"><span class="badge">FEATURED</span><h4>Toyota Corolla Grande</h4><p>2022 • Automatic • Petrol • Lahore • 32,000 KM</p><div><span class="price">Rs 5,850,000</span><span class="old">6,200,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80"><div class="card-body"><span class="badge">🔥 SUPERCAR</span><h4>Lamborghini Huracan EVO</h4><p>2023 • Automatic • Petrol • Dubai • 5,000 KM</p><div><span class="price">$285,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?w=800&q=80"><div class="card-body"><span class="badge">NEW</span><h4>Honda Civic Oriel Turbo</h4><p>2021 • Automatic • Petrol • Faisalabad • 28,000 KM</p><div><span class="price">Rs 6,450,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=800&q=80"><div class="card-body"><span class="badge">⭐ FERRARI</span><h4>Ferrari 488 GTB</h4><p>2022 • Automatic • Petrol • London • 8,200 KM</p><div><span class="price">$320,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80"><div class="card-body"><h4>Suzuki Alto VXL AGS</h4><p>2023 • Automatic • Petrol • Islamabad • 12,000 KM</p><div><span class="price">Rs 2,950,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1631262380470-1a1e1a5a5b5a?w=800&q=80"><div class="card-body"><span class="badge">👑 ULTRA LUXURY</span><h4>Rolls Royce Phantom VIII</h4><p>2023 • Automatic • Petrol • Dubai • 3,000 KM</p><div><span class="price">$520,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&q=80"><div class="card-body"><h4>Toyota Fortuner Sigma 4</h4><p>2020 • Automatic • Diesel • Karachi • 45,000 KM</p><div><span class="price">Rs 11,500,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80"><div class="card-body"><h4>Bentley Continental GT</h4><p>2022 • Automatic • Petrol • New York • 10,500 KM</p><div><span class="price">$275,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80"><div class="card-body"><h4>Honda City Aspire</h4><p>2022 • Manual • Petrol • Multan • 20,000 KM</p><div><span class="price">Rs 3,850,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80"><div class="card-body"><h4>Porsche 911 Turbo S</h4><p>2023 • Automatic • Petrol • Germany • 6,800 KM</p><div><span class="price">$235,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80"><div class="card-body"><h4>KIA Sportage AWD</h4><p>2021 • Automatic • Petrol • Lahore • 35,000 KM</p><div><span class="price">Rs 7,200,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80"><div class="card-body"><h4>McLaren 720S Spider</h4><p>2021 • Automatic • Petrol • Dubai • 12,000 KM</p><div><span class="price">$310,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=80"><div class="card-body"><h4>Suzuki Swift GLX</h4><p>2023 • Automatic • Petrol • Faisalabad • 8,000 KM</p><div><span class="price">Rs 4,650,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&q=80"><div class="card-body"><h4>Range Rover Autobiography</h4><p>2023 • Automatic • Petrol • London • 9,000 KM</p><div><span class="price">$185,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&q=80"><div class="card-body"><h4>Toyota Land Cruiser ZX</h4><p>2019 • Automatic • Diesel • Islamabad • 60,000 KM</p><div><span class="price">Rs 28,500,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80"><div class="card-body"><h4>Mercedes-AMG G63</h4><p>2023 • Automatic • Petrol • Dubai • 7,500 KM</p><div><span class="price">$210,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
 </div>
 </div>
 
 <div class="box" id="sell">
-<h3>🚗 Sell Your Car - Get Best Price in 1 Day</h3>
-<p>Fill this form, Ahmad will call you back in 30 minutes!</p><br>
+<h3>💎 Sell Your Luxury Car - Get Best Price Worldwide</h3>
+<p>Fill this form, Ahmad will call you back in 30 minutes! We buy Supercars, Luxury SUVs & Sports Cars.</p><br>
 <input type="text" placeholder="Your Name">
-<input type="text" placeholder="Your Mobile Number">
-<input type="text" placeholder="Car Name - Example: Corolla 2021">
-<input type="text" placeholder="Your Demand Price">
-<select><option>Select City</option><option>Faisalabad</option><option>Lahore</option><option>Karachi</option><option>Islamabad</option></select>
-<textarea placeholder="Car Details - Model, KM, Condition..."></textarea>
-<button>Submit - Get Free Valuation</button>
+<input type="text" placeholder="Your WhatsApp Number">
+<input type="text" placeholder="Car Name - Example: Lamborghini Huracan 2022">
+<input type="text" placeholder="Your Demand Price in USD">
+<select><option>Select Country</option><option>UAE - Dubai</option><option>UK - London</option><option>USA - New York</option><option>Pakistan</option><option>Other</option></select>
+<textarea placeholder="Car Details - Model, KM, Condition, Color..."></textarea>
+<button>Submit - Get Free Valuation in USD ✨</button>
 </div>
 
 <div class="box" id="about">
-<h3>🏢 About Ahmad - AutoVista</h3>
-<p>Hi, I am Ahmad from Faisalabad. AutoVista is my trusted car buying and selling platform. My mission is to make car buying easy, safe and transparent for everyone.</p><br>
-<li>✅ 100% Verified Cars - No Accident History</li>
-<li>✅ Complete File & Documents Checked</li>
-<li>✅ Home Delivery All Over Pakistan</li>
-<li>✅ Easy Installment Plan - 12 to 36 Months</li>
-<li>✅ Free Car Inspection Before Buying</li>
+<h3>🏢 About Ahmad - AutoVista Luxury</h3>
+<p>Hi, I am Ahmad. AutoVista Luxury is a premium car dealership for VIP clients around the world. From Dubai to London to New York, we deliver dream cars to your doorstep.</p><br>
+<li>✅ 100% Verified Supercars - Full Service History</li>
+<li>✅ Worldwide Shipping - Dubai, UK, USA, Europe, Pakistan</li>
+<li>✅ Secure Payment - Bank Transfer & Escrow</li>
+<li>✅ Custom Order - Any Car, Any Color, Any Spec</li>
+<li>✅ VIP Service - Private Viewing & Test Drive</li>
 <li>✅ Money Back Guarantee</li>
 </div>
 
 <div class="box" id="reviews">
-<h3>⭐ What Our Customers Say</h3>
-<div class="review"><b>Ahmed Raza - Lahore ⭐⭐⭐⭐⭐</b><p>"I bought Corolla from Ahmad. Very honest dealing, car was exactly as shown. Highly recommended!"</p></div>
-<div class="review"><b>Usman Ali - Faisalabad ⭐⭐⭐⭐⭐</b><p>"Sold my Civic to Ahmad in just 1 day at best price. Very fast and easy process. Thank you!"</p></div>
-<div class="review"><b>Bilal Khan - Islamabad ⭐⭐⭐⭐⭐</b><p>"Best dealer in Pakistan. Ahmad is very cooperative. I will buy my next car from him only."</p></div>
+<h3>⭐ VIP Clients Reviews</h3>
+<div class="review"><b>Sheikh Ahmed - Dubai ⭐⭐⭐⭐⭐</b><p>"Bought Lamborghini from Ahmad. Super fast delivery to Dubai, car was perfect. Best luxury dealer!"</p></div>
+<div class="review"><b>James Wilson - London ⭐⭐⭐⭐⭐</b><p>"I bought Rolls Royce Phantom. Very professional, transparent dealing. Highly recommended for luxury cars."</p></div>
+<div class="review"><b>Michael Smith - New York ⭐⭐⭐⭐⭐</b><p>"Best experience ever. Ahmad arranged everything - shipping, papers, all. My Ferrari arrived in 10 days!"</p></div>
 </div>
 
 <div class="box" id="contact">
-<h3>📞 Contact Ahmad</h3>
-<p><b>Owner:</b> Ahmad</p>
-<p><b>Address:</b> Main Susan Road, Faisalabad, Pakistan</p>
+<h3>📞 Contact Ahmad - VIP Line</h3>
+<p><b>Owner:</b> Ahmad - CEO AutoVista Luxury</p>
+<p><b>Head Office:</b> Main Susan Road, Faisalabad, Pakistan</p>
+<p><b>Branch:</b> Dubai | London | New York</p>
 <p><b>Phone / WhatsApp:</b> 0301-9485263</p>
-<p><b>Timing:</b> 9 AM - 9 PM (Open 7 Days)</p>
-<p><b>Email:</b> ahmad@autovista.pk</p><br>
+<p><b>Timing:</b> 24/7 For VIP Clients</p>
+<p><b>Email:</b> ahmad@autovista-luxury.com</p><br>
 <a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad Now</a>
 <a class="btn btn2" href="tel:+923019485263">Call Ahmad: 0301-9485263</a>
 </div>
 
 <footer>
-<h3>AUTOVISTA BY AHMAD</h3>
-<p>Your Trusted Car Dealer in Pakistan</p><br>
-<p>Home | Cars | Sell Car | About | Contact</p><br>
+<h3>AUTOVISTA LUXURY BY AHMAD</h3>
+<p>Your Trusted Luxury Car Dealer Worldwide</p><br>
+<p>Home | Luxury Cars | Sell Car | About | Contact</p><br>
 <a href="https://wa.me/923019485263">WhatsApp</a> | <a href="tel:+923019485263">Call</a><br><br>
-<p style="font-size:12px;opacity:.7">© 2026 AutoVista by Ahmad - All Rights Reserved | Made by WebCraft By Us</p>
+<p style="font-size:12px;opacity:.7">© 2026 AutoVista Luxury by Ahmad - All Rights Reserved | Made by WebCraft By Us</p>
 </footer>
 
 <a class="float" href="https://wa.me/923019485263">💬 WhatsApp Ahmad</a>
