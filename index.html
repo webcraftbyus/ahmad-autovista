@@ -26,22 +26,33 @@ nav a{color:#d4af37;text-decoration:none;margin:0 8px;font-size:13px;font-weight
 .section h3{font-size:24px;margin-bottom:5px;color:#d4af37}
 .section p{font-size:13px;opacity:.7;margin-bottom:15px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#1a1a1a;border-radius:15px;overflow:hidden;border:1px solid #333}
-.card:hover{transform:translateY(-8px) scale(1.02);border-color:#d4af37;box-shadow:0 15px 35px rgba(212,175,55,.4)}
-.card img{width:100%;height:150px;object-fit:cover;background:#222}
+.card{background:#1a1a1a;border-radius:15px;overflow:hidden;border:1px solid #333;transition:.3s;animation:cardIn .8s ease}
+.card:hover{transform:translateY(-8px) scale(1.02);border-color:#d4af37;box-shadow:0 15px 35px rgba(212,175,55,.5)}
+.img-box{overflow:hidden;height:150px;position:relative}
+.img-box img{width:100%;height:100%;object-fit:cover;background:#222;animation:kenBurns 6s ease-in-out infinite alternate}
+.card:nth-child(2) .img-box img{animation-delay:.5s}
+.card:nth-child(3) .img-box img{animation-delay:1s}
+.card:nth-child(4) .img-box img{animation-delay:1.5s}
+.card:nth-child(5) .img-box img{animation-delay:2s}
+.card:nth-child(6) .img-box img{animation-delay:2.5s}
+.card:nth-child(7) .img-box img{animation-delay:3s}
+.card:nth-child(8) .img-box img{animation-delay:3.5s}
+.card:hover .img-box img{animation:zoomBig .5s ease forwards;filter:brightness(1.15)}
+.img-box:after{content:"✨ VIEW";position:absolute;bottom:8px;right:8px;background:rgba(212,175,55,.9);color:#000;font-size:10px;font-weight:bold;padding:3px 8px;border-radius:20px;animation:bounce 1.5s infinite}
 .card-body{padding:12px}
-.card-body h4{font-size:16px;color:#fff}
+.card-body h4{font-size:16px;color:#fff;animation:slideLeft .7s ease}
 .card-body p{font-size:13px;color:#aaa;margin:5px 0}
-.price{color:#d4af37;font-weight:bold;font-size:19px}
-.btn{display:block;text-align:center;background:#d4af37;color:#000;padding:11px;border-radius:10px;text-decoration:none;margin-top:8px;font-weight:bold}
+.price{color:#d4af37;font-weight:bold;font-size:19px;animation:priceGlow 2s infinite;display:inline-block}
+.btn{display:block;text-align:center;background:#d4af37;color:#000;padding:11px;border-radius:10px;text-decoration:none;margin-top:8px;font-weight:bold;transition:.2s}
+.btn:hover{transform:scale(1.03);box-shadow:0 0 15px #d4af37}
 .btn2{background:#fff;color:#000}
 .badge{background:#d4af37;color:#000;font-size:11px;padding:3px 8px;border-radius:20px;font-weight:bold;display:inline-block;animation:bounce 1.5s infinite}
 .box{background:#1a1a1a;margin:10px 15px;padding:18px;border-radius:15px;border:1px solid #333}
 .box h3{margin-bottom:10px;color:#d4af37}
 .box p,.box li{font-size:14px;line-height:1.6;color:#ddd}
 .box input,.box textarea,.box select{width:100%;padding:12px;margin-bottom:10px;border:1px solid #333;border-radius:10px;background:#222;color:#fff}
-.box button{width:100%;background:#d4af37;color:#000;padding:13px;border:none;border-radius:10px;font-weight:bold;font-size:16px}
-.review{background:#222;border-left:4px solid #d4af37;padding:12px;margin-bottom:10px;border-radius:10px}
+.box button{width:100%;background:#d4af37;color:#000;padding:13px;border:none;border-radius:10px;font-weight:bold;font-size:16px;animation:pulse 2s infinite}
+.review{background:#222;border-left:4px solid #d4af37;padding:12px;margin-bottom:10px;border-radius:10px;animation:slideLeft .7s ease}
 footer{background:#000;color:#fff;text-align:center;padding:25px 15px;border-top:2px solid #d4af37}
 footer a{color:#d4af37;text-decoration:none;font-weight:bold}
 .float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:bold;animation:floatBtn 2s infinite;z-index:99}
@@ -53,6 +64,11 @@ footer a{color:#d4af37;text-decoration:none;font-weight:bold}
 @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @keyframes floatBtn{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes drive{0%,100%{transform:translateX(-10px)}50%{transform:translateX(10px)}}
+@keyframes kenBurns{0%{transform:scale(1) translateX(0)}100%{transform:scale(1.15) translateX(-8px)}}
+@keyframes zoomBig{from{transform:scale(1)}to{transform:scale(1.2) rotate(1deg)}}
+@keyframes cardIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideLeft{from{transform:translateX(-20px);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes priceGlow{0%,100%{text-shadow:0 0 0 #d4af37}50%{text-shadow:0 0 12px #d4af37}}
 @media(max-width:550px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -83,29 +99,21 @@ footer a{color:#d4af37;text-decoration:none;font-weight:bold}
 <p>Only for VIP Clients - Worldwide Shipping Available</p>
 <div class="grid">
 
-<!-- 1 LAMBORGHINI - Yellow Lamborghini - SAHI -->
-<div class="card"><img src="https://img.goodfon.ru/original/800x600/b/3d/lamborghini-huracan-lp610-7458.jpg"><div class="card-body"><span class="badge">🔥 SUPERCAR</span><h4>Lamborghini Huracan EVO</h4><p>2023 • Automatic • Petrol • Dubai • 5,000 KM</p><div><span class="price">$285,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://img.goodfon.ru/original/800x600/b/3d/lamborghini-huracan-lp610-7458.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80'"></div><div class="card-body"><span class="badge">🔥 SUPERCAR</span><h4>Lamborghini Huracan EVO</h4><p>2023 • Automatic • Petrol • Dubai • 5,000 KM</p><div><span class="price">$285,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<!-- 2 FERRARI - Red Ferrari - SAHI -->
-<div class="card"><img src="https://framerusercontent.com/images/PjBjWaK8s95i4GosqlSfnPiPmZw.jpeg?width=1200"><div class="card-body"><span class="badge">⭐ FERRARI</span><h4>Ferrari 488 GTB</h4><p>2022 • Automatic • Petrol • London • 8,200 KM</p><div><span class="price">$320,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://framerusercontent.com/images/PjBjWaK8s95i4GosqlSfnPiPmZw.jpeg?width=1200" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=800&q=80'"></div><div class="card-body"><span class="badge">⭐ FERRARI</span><h4>Ferrari 488 GTB</h4><p>2022 • Automatic • Petrol • London • 8,200 KM</p><div><span class="price">$320,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<!-- 3 ROLLS ROYCE - White Rolls Royce - SAHI - Ab Gayab Nahi Hogi -->
-<div class="card"><img src="https://img.goodfon.com/wallpaper/nbig/2/ee/super-car-wallpaper-2259.webp"><div class="card-body"><span class="badge">👑 ULTRA LUXURY</span><h4>Rolls Royce Phantom VIII</h4><p>2023 • Automatic • Petrol • Dubai • 3,000 KM</p><div><span class="price">$520,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://img.goodfon.com/wallpaper/nbig/2/ee/super-car-wallpaper-2259.webp" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80'"></div><div class="card-body"><span class="badge">👑 ULTRA LUXURY</span><h4>Rolls Royce Phantom VIII</h4><p>2023 • Automatic • Petrol • Dubai • 3,000 KM</p><div><span class="price">$520,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<!-- 4 BENTLEY - Green Bentley - SAHI -->
-<div class="card"><img src="https://i.pinimg.com/originals/a4/1f/16/a41f1695c2a1d05758cbd6cff0a93310.jpg"><div class="card-body"><h4>Bentley Continental GT</h4><p>2022 • Automatic • Petrol • New York • 10,500 KM</p><div><span class="price">$275,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://i.pinimg.com/originals/a4/1f/16/a41f1695c2a1d05758cbd6cff0a93310.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80'"></div><div class="card-body"><h4>Bentley Continental GT</h4><p>2022 • Automatic • Petrol • New York • 10,500 KM</p><div><span class="price">$275,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<!-- 5 PORSCHE - Silver Porsche - SAHI -->
-<div class="card"><img src="https://en.wheelz.me/wp-content/uploads/2020/03/Porsche-911-Turbo-S-14.jpg"><div class="card-body"><h4>Porsche 911 Turbo S</h4><p>2023 • Automatic • Petrol • Germany • 6,800 KM</p><div><span class="price">$235,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://en.wheelz.me/wp-content/uploads/2020/03/Porsche-911-Turbo-S-14.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80'"></div><div class="card-body"><h4>Porsche 911 Turbo S</h4><p>2023 • Automatic • Petrol • Germany • 6,800 KM</p><div><span class="price">$235,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<!-- 6 McLAREN - Orange McLaren 720S - SAHI -->
-<div class="card"><img src="https://paultan.org/cn/image/2017/03/McLaren-720S-23-768x341.jpg"><div class="card-body"><h4>McLaren 720S Spider</h4><p>2021 • Automatic • Petrol • Dubai • 12,000 KM</p><div><span class="price">$310,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://paultan.org/cn/image/2017/03/McLaren-720S-23-768x341.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80'"></div><div class="card-body"><h4>McLaren 720S Spider</h4><p>2021 • Automatic • Petrol • Dubai • 12,000 KM</p><div><span class="price">$310,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<!-- 7 RANGE ROVER - White Range Rover SUV - AB MERCEDES NAHI HAI - FIXED -->
-<div class="card"><img src="https://www.alainclass.com/wp-content/uploads/2024/01/2023-Range-Rover-Autobiography-P530-White-6852-8.jpg"><div class="card-body"><h4>Range Rover Autobiography</h4><p>2023 • Automatic • Petrol • London • 9,000 KM</p><div><span class="price">$185,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://autozilla.co.uk/wp-content/uploads/2022/05/jannis-lucas-iv8H2V-uZ6c-unsplash-scaled.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=800&q=80'"></div><div class="card-body"><h4>Range Rover Autobiography</h4><p>2023 • Automatic • Petrol • London • 9,000 KM</p><div><span class="price">$185,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
-<!-- 8 G63 - Black G63 Dabba Gari - AB GREY CAR NAHI HAI - FIXED -->
-<div class="card"><img src="https://toyzrentalme.com/wp-content/uploads/2025/03/URB00168.jpg"><div class="card-body"><h4>Mercedes-AMG G63</h4><p>2023 • Automatic • Petrol • Dubai • 7,500 KM</p><div><span class="price">$210,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+<div class="card"><div class="img-box"><img src="https://toyzrentalme.com/wp-content/uploads/2025/03/URB00168.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80'"></div><div class="card-body"><h4>Mercedes-AMG G63</h4><p>2023 • Automatic • Petrol • Dubai • 7,500 KM</p><div><span class="price">$210,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
 
 </div>
 </div>
