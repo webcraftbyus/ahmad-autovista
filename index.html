@@ -1,95 +1,141 @@
  <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AutoVista - Drive Your Dream</title>
+<title>AutoVista by Ahmad - Buy & Sell Cars in Pakistan</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
-body{background:#f5f5f5}
-header{position:fixed;top:0;left:0;width:100%;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:12px 4%;background:#000}
-.logo{color:#fff;font-weight:900;font-size:22px;line-height:1}.logo span{color:#ffc107;font-size:10px;display:block;letter-spacing:2px}
-.hbtn{background:#ffc107;color:#000;padding:10px 16px;border-radius:25px;text-decoration:none;font-weight:800;font-size:13px;animation:btnPulse 1.2s infinite}
-@keyframes btnPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
-.hero{margin-top:60px;min-height:85vh;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1600&q=80');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;padding:40px 5%;color:#fff;animation:heroZoom 6s ease-in-out infinite alternate}
-@keyframes heroZoom{from{background-size:100%}to{background-size:118%}}
-.hero h1{font-size:52px;line-height:1.05;animation:slideDown 1s ease}
-@keyframes slideDown{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:translateY(0)}}
-.hero h1 span{color:#ffc107;animation:glow 1.5s infinite}
-@keyframes glow{0%,100%{text-shadow:0 0 5px #ffc107}50%{text-shadow:0 0 20px #ffc107,0 0 30px #fff}}
-.b1{background:#ffc107;color:#000;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;animation:floatBtn 2s ease-in-out infinite}
-@keyframes floatBtn{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.slider{overflow:hidden;background:#fff;padding:12px 0;border:3px solid #ffc107}
-.slider-track{display:flex;gap:12px;width:max-content;animation:slideLeft 14s linear infinite}
-@keyframes slideLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.slider-track img{width:280px;height:180px;object-fit:cover;border-radius:15px;border:2px solid #ffc107}
-.features{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;padding:25px 5%;background:#fff}
-section{padding:40px 5%}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.about img{width:100%;height:320px;object-fit:cover;border-radius:20px;animation:picZoom 4s ease-in-out infinite alternate}
-@keyframes picZoom{from{transform:scale(1)}to{transform:scale(1.06)}}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-top:20px}
-.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative;animation:cardFloat 3s ease-in-out infinite}
-@keyframes cardFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.card:before{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);z-index:2;animation:shine 2.5s infinite}
-@keyframes shine{to{left:150%}}
-.card img{width:100%;height:190px;object-fit:cover;display:block;animation:picZoom 3s ease-in-out infinite alternate}
-.info{padding:16px}
-.tag{font-size:11px;font-weight:800;padding:5px 10px;border-radius:15px;color:#fff;display:inline-block;animation:tagJump 1.5s infinite}
-@keyframes tagJump{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.info h3{margin:10px 0 4px;font-size:19px}.info p{font-size:12px;color:#888}
-.price{font-size:22px;font-weight:900;margin:10px 0;animation:priceBlink 1s infinite}
-@keyframes priceBlink{0%,100%{opacity:1;color:#000;transform:scale(1)}50%{opacity:.5;color:#ff9800;transform:scale(1.05)}}
-.view{display:block;text-align:center;background:#111;color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:700;animation:viewPulse 2s infinite}
-@keyframes viewPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
-.testi{background:#111;color:#fff}
-.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px}
-.tcard{background:#fff;color:#111;padding:20px;border-radius:15px;animation:cardFloat 3s ease-in-out infinite}
-.cta{border-radius:20px;background:linear-gradient(45deg,#111,#333,#ffc107);background-size:200% 200%;animation:grad 3s ease infinite;padding:40px;color:#fff;text-align:center}
-@keyframes grad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-footer{background:#000;color:#aaa;padding:25px;text-align:center;font-size:13px}
-@media(max-width:700px){.hero h1{font-size:36px}.features{grid-template-columns:1fr 1fr}.about,.tgrid{grid-template-columns:1fr}}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f1f5f9;color:#111}
+header{background:#0f172a;color:#fff;padding:15px;text-align:center;position:sticky;top:0;z-index:99}
+header h1{font-size:30px} header h1 span{color:#facc15}
+header p{font-size:12px;opacity:.8}
+nav{background:#1e293b;padding:10px;text-align:center}
+nav a{color:#fff;text-decoration:none;margin:0 10px;font-size:13px;font-weight:bold}
+.hero{background:linear-gradient(135deg,#0f172a,#2563eb);color:#fff;padding:40px 15px;text-align:center}
+.hero h2{font-size:32px;line-height:1.2}
+.hero p{margin:15px 0 20px;opacity:.9}
+.hero a{background:#facc15;color:#000;padding:13px 25px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
+.search{background:#fff;margin:-18px 15px 10px;padding:15px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,.12)}
+.search input,.search select{width:100%;padding:12px;margin-bottom:8px;border:1px solid #ddd;border-radius:10px}
+.search button{width:100%;background:#0f172a;color:#fff;padding:12px;border:none;border-radius:10px;font-weight:bold}
+.section{padding:15px}
+.section h3{font-size:23px;margin-bottom:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.card img{width:100%;height:140px;object-fit:cover}
+.card-body{padding:12px}
+.card-body h4{font-size:16px}
+.card-body p{font-size:13px;color:#666;margin:5px 0}
+.price{color:#16a34a;font-weight:bold;font-size:17px}
+.old{color:#999;text-decoration:line-through;font-size:13px;margin-left:5px}
+.btn{display:block;text-align:center;background:#16a34a;color:#fff;padding:11px;border-radius:10px;text-decoration:none;margin-top:8px;font-weight:bold}
+.btn2{background:#0f172a}
+.badge{background:#facc15;color:#000;font-size:11px;padding:3px 8px;border-radius:20px;font-weight:bold}
+.box{background:#fff;margin:10px 15px;padding:18px;border-radius:15px}
+.box h3{margin-bottom:10px}
+.box p,.box li{font-size:14px;line-height:1.6}
+.box input,.box textarea,.box select{width:100%;padding:12px;margin-bottom:10px;border:1px solid #ddd;border-radius:10px}
+.box button{width:100%;background:#16a34a;color:#fff;padding:13px;border:none;border-radius:10px;font-weight:bold;font-size:16px}
+.review{background:#fff;border-left:4px solid #facc15;padding:12px;margin-bottom:10px;border-radius:10px}
+footer{background:#0f172a;color:#fff;text-align:center;padding:25px 15px}
+footer a{color:#facc15;text-decoration:none;font-weight:bold}
+.float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 5px 15px rgba(0,0,0,.3)}
+@media(max-width:550px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="logo">AutoVista<span>DRIVE YOUR DREAM</span></div><a class="hbtn" href="https://wa.me/923019485263">Book Test Drive</a></header>
-<div class="hero"><p style="color:#ffc107;font-size:12px;letter-spacing:2px">PREMIUM CARS - FAISALABAD</p><h1>Drive the<br><span>Extraordinary</span></h1><p style="margin:15px 0;color:#ddd;max-width:450px">Finest selection of premium and reliable cars. Your next journey begins here.</p><div><a class="b1" href="#cars">Browse Inventory</a></div></div>
-<div class="slider"><div class="slider-track">
-<img src="https://media.toyota-gib.com/web/models/corolla/zre182l-gexnk/zre182l-gexnk-g3.webp">
-<img src="https://imgs.etvbharat.com/etvbharat/prod-images/03-09-2024/22362903_fortuner2.jpg">
-<img src="https://pictures.dealer.com/d/dvroperhonda/1234/c6f3f13210e24d11966a4d84c717add0.jpg">
-<img src="https://cdn.carbee.org/car-images-main/22905474_main.webp">
-<img src="https://media.toyota-gib.com/web/models/corolla/zre182l-gexnk/zre182l-gexnk-g3.webp">
-<img src="https://imgs.etvbharat.com/etvbharat/prod-images/03-09-2024/22362903_fortuner2.jpg">
-<img src="https://pictures.dealer.com/d/dvroperhonda/1234/c6f3f13210e24d11966a4d84c717add0.jpg">
-<img src="https://cdn.carbee.org/car-images-main/22905474_main.webp">
-</div></div>
-<div class="features">
-<div><h4>Certified Pre-Owned</h4><p style="font-size:12px;color:#888">Quality you can trust</p></div>
-<div><h4>Competitive Pricing</h4><p style="font-size:12px;color:#888">Best deals in town</p></div>
-<div><h4>Expert Support</h4><p style="font-size:12px;color:#888">Here to help you</p></div>
-<div><h4>Easy Trade-In</h4><p style="font-size:12px;color:#888">Upgrade with confidence</p></div>
+
+<header><h1>AUTO<span>VISTA</span></h1><p>By Ahmad | Trusted Cars | Faisalabad, Pakistan</p></header>
+<nav><a href="#cars">Cars</a><a href="#sell">Sell Car</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+
+<div class="hero">
+<h2>Find Your Dream Car<br>At Best Price</h2>
+<p>Hi, I am Ahmad. Buy & Sell New and Used Cars in Pakistan. 100% Verified Cars, Easy Process, Home Delivery.</p>
+<a href="https://wa.me/923019485263">Chat with Ahmad on WhatsApp →</a>
+<p style="margin-top:12px;font-size:13px">⭐ 4.9 Rating | 500+ Happy Customers | Faisalabad</p>
 </div>
-<section id="about"><div class="about">
-<img src="https://www.lfcars.fi/wp-content/uploads/lfcars-introbg2018e.jpg">
-<div><p style="color:#f5a623;font-weight:800;font-size:12px;letter-spacing:2px">ABOUT AUTOVISTA</p><h2 style="font-size:34px">Your Trusted Car Partner</h2><p style="color:#666;line-height:1.6;font-size:14px">AutoVista more than just a dealership - we are your long-term car partner. We offer a wide range of top-quality vehicles, transparent pricing, and expert support.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0;font-size:13px;font-weight:700"><span>Wide range of new and used cars</span><span>Transparent and secure transactions</span><span>Professional and friendly team</span><span>After-sales support</span></div><a href="https://wa.me/923019485263" style="background:#111;color:#fff;padding:12px 22px;border-radius:25px;text-decoration:none;display:inline-block;font-size:13px">Learn More</a></div>
-</div></section>
-<section id="cars" style="background:#fff"><p style="color:#f5a623;font-weight:800;font-size:12px">FEATURED CARS</p><h2 style="font-size:30px">Popular Cars for You</h2><div class="grid">
-<div class="card"><img src="https://media.toyota-gib.com/web/models/corolla/zre182l-gexnk/zre182l-gexnk-g3.webp"><div class="info"><span class="tag" style="background:#ffc107;color:#000">Best Seller</span><h3>T&#111;y&#111;ta C&#111;r&#111;lla</h3><p>2023 - Automatic - Petrol - White Sedan</p><div class="price">Rs. 68,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Corolla leni hai">View Details -></a></div></div>
-<div class="card"><img src="https://imgs.etvbharat.com/etvbharat/prod-images/03-09-2024/22362903_fortuner2.jpg"><div class="info"><span class="tag" style="background:#2196f3">New Arrival</span><h3>T&#111;y&#111;ta F&#111;rtuner</h3><p>2024 - Automatic - Diesel - Black SUV</p><div class="price">Rs. 1,45,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Fortuner leni hai">View Details -></a></div></div>
-<div class="card"><img src="https://pictures.dealer.com/d/dvroperhonda/1234/c6f3f13210e24d11966a4d84c717add0.jpg"><div class="info"><span class="tag" style="background:#4caf50">Popular</span><h3>H&#111;nda Civic</h3><p>2023 - Automatic - Petrol - Blue Sedan</p><div class="price">Rs. 95,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Civic leni hai">View Details -></a></div></div>
-<div class="card"><img src="https://cdn.carbee.org/car-images-main/22905474_main.webp"><div class="info"><span class="tag" style="background:#9c27b0">Luxury</span><h3>T&#111;y&#111;ta Land Cruiser</h3><p>2024 - Automatic - Diesel - White SUV</p><div class="price">Rs. 2,80,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Land Cruiser leni hai">View Details -></a></div></div>
-<div class="card"><img src="https://www.lfcars.fi/wp-content/uploads/lfcars-introbg2018e.jpg"><div class="info"><span class="tag" style="background:#ff9800">Best Seller</span><h3>P&#111;rsche Panamera</h3><p>2022 - Automatic - Petrol - Black Sedan</p><div class="price">Rs. 3,10,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Panamera leni hai">View Details -></a></div></div>
-<div class="card"><img src="https://media-mbst-pub-ue1.s3.amazonaws.com/creatr-uploaded-images/2020-05/737ce070-92ae-11ea-94bf-36883358bdfe"><div class="info"><span class="tag" style="background:#2196f3">New Arrival</span><h3>K&#105;a Sp&#111;rtage</h3><p>2024 - Automatic - Petrol - White SUV</p><div class="price">Rs. 92,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe Sportage leni hai">View Details -></a></div></div>
-<div class="card"><img src="https://m.ebinhadi.biz/media/fleet/2017/05/ad37ca45613a5b5673d80d5b1c2e7992.jpg"><div class="info"><span class="tag" style="background:#4caf50">Popular</span><h3>H&#111;nda City</h3><p>2023 - Automatic - Petrol - Red Sedan</p><div class="price">Rs. 48,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe City leni hai">View Details -></a></div></div>
-<div class="card"><img src="https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/03/601501-33.jpg?w=1200&h=675&fit=crop"><div class="info"><span class="tag" style="background:#9c27b0">Luxury</span><h3>A&#117;di A4</h3><p>2023 - Automatic - Petrol - Silver Sedan</p><div class="price">Rs. 1,85,00,000</div><a class="view" href="https://wa.me/923019485263?text=Mujhe 【entity-Audi¦canonical_name=Audi】 A4 leni hai">View Details -></a></div></div>
-</div></section>
-<section class="testi"><p style="color:#ffc107;font-size:12px;letter-spacing:2px">TESTIMONIALS</p><h2 style="font-size:30px">What Our Customers Say</h2><div class="tgrid">
-<div class="tcard"><b>5 Stars</b><p style="margin:10px 0;color:#555;font-size:13px">Amazing experience! The team was very helpful and made the whole process so easy.</p><b> Ahmed Khan</b><p>Lahore</p></div>
-<div class="tcard"><b>5 Stars</b><p style="margin:10px 0;color:#555;font-size:13px">Found the perfect car at a great price. Staff is professional.</p><b>Sara Ahmed</b><p>Karachi</p></div>
-<div class="tcard"><b>5 Stars</b><p style="margin:10px 0;color:#555;font-size:13px">Excellent service and wide variety. Really happy with my purchase.</p><b>Shahzaib Raza</b><p>Faisalabad</p></div>
-</div></section>
-<section><div class="cta"><h2>Book Your Test Drive Today</h2><p style="margin:12px 0">Schedule a test drive and find your perfect car.</p><a class="b1" href="https://wa.me/923019485263?text=Mujhe Test Drive book karni hai">Schedule Test Drive</a><p style="margin-top:15px;font-size:13px">0301-9485263 | Faisalabad</p></div></section>
-<footer>© 2026 AutoVista - Faisalabad</footer>
+
+<div class="search">
+<input type="text" placeholder="Search Car - Corolla, Civic, Alto...">
+<select><option>Select City</option><option>Faisalabad</option><option>Lahore</option><option>Karachi</option><option>Islamabad</option></select>
+<select><option>Select Budget</option><option>Under 30 Lakh</option><option>30 - 60 Lakh</option><option>60 Lakh +</option></select>
+<button>Search Cars</button>
+</div>
+
+<div class="section" id="cars">
+<h3>🔥 Featured Cars - Fresh Stock</h3>
+<div class="grid">
+
+<div class="card"><img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800&q=80"><div class="card-body"><span class="badge">FEATURED</span><h4>Toyota Corolla Grande</h4><p>2022 • Automatic • Petrol • Lahore • 32,000 KM</p><div><span class="price">Rs 5,850,000</span><span class="old">6,200,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?w=800&q=80"><div class="card-body"><span class="badge">NEW</span><h4>Honda Civic Oriel Turbo</h4><p>2021 • Automatic • Petrol • Faisalabad • 28,000 KM</p><div><span class="price">Rs 6,450,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80"><div class="card-body"><h4>Suzuki Alto VXL AGS</h4><p>2023 • Automatic • Petrol • Islamabad • 12,000 KM</p><div><span class="price">Rs 2,950,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800&q=80"><div class="card-body"><h4>Toyota Fortuner Sigma 4</h4><p>2020 • Automatic • Diesel • Karachi • 45,000 KM</p><div><span class="price">Rs 11,500,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80"><div class="card-body"><h4>Honda City Aspire</h4><p>2022 • Manual • Petrol • Multan • 20,000 KM</p><div><span class="price">Rs 3,850,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80"><div class="card-body"><h4>KIA Sportage AWD</h4><p>2021 • Automatic • Petrol • Lahore • 35,000 KM</p><div><span class="price">Rs 7,200,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&q=80"><div class="card-body"><h4>Suzuki Swift GLX</h4><p>2023 • Automatic • Petrol • Faisalabad • 8,000 KM</p><div><span class="price">Rs 4,650,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&q=80"><div class="card-body"><h4>Toyota Land Cruiser ZX</h4><p>2019 • Automatic • Diesel • Islamabad • 60,000 KM</p><div><span class="price">Rs 28,500,000</span></div><a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad</a><a class="btn btn2" href="tel:+923019485263">Call Ahmad</a></div></div>
+
+</div>
+</div>
+
+<div class="box" id="sell">
+<h3>🚗 Sell Your Car - Get Best Price in 1 Day</h3>
+<p>Fill this form, Ahmad will call you back in 30 minutes!</p><br>
+<input type="text" placeholder="Your Name">
+<input type="text" placeholder="Your Mobile Number">
+<input type="text" placeholder="Car Name - Example: Corolla 2021">
+<input type="text" placeholder="Your Demand Price">
+<select><option>Select City</option><option>Faisalabad</option><option>Lahore</option><option>Karachi</option><option>Islamabad</option></select>
+<textarea placeholder="Car Details - Model, KM, Condition..."></textarea>
+<button>Submit - Get Free Valuation</button>
+</div>
+
+<div class="box" id="about">
+<h3>🏢 About Ahmad - AutoVista</h3>
+<p>Hi, I am Ahmad from Faisalabad. AutoVista is my trusted car buying and selling platform. My mission is to make car buying easy, safe and transparent for everyone.</p><br>
+<li>✅ 100% Verified Cars - No Accident History</li>
+<li>✅ Complete File & Documents Checked</li>
+<li>✅ Home Delivery All Over Pakistan</li>
+<li>✅ Easy Installment Plan - 12 to 36 Months</li>
+<li>✅ Free Car Inspection Before Buying</li>
+<li>✅ Money Back Guarantee</li>
+</div>
+
+<div class="box" id="reviews">
+<h3>⭐ What Our Customers Say</h3>
+<div class="review"><b>Ahmed Raza - Lahore ⭐⭐⭐⭐⭐</b><p>"I bought Corolla from Ahmad. Very honest dealing, car was exactly as shown. Highly recommended!"</p></div>
+<div class="review"><b>Usman Ali - Faisalabad ⭐⭐⭐⭐⭐</b><p>"Sold my Civic to Ahmad in just 1 day at best price. Very fast and easy process. Thank you!"</p></div>
+<div class="review"><b>Bilal Khan - Islamabad ⭐⭐⭐⭐⭐</b><p>"Best dealer in Pakistan. Ahmad is very cooperative. I will buy my next car from him only."</p></div>
+</div>
+
+<div class="box" id="contact">
+<h3>📞 Contact Ahmad</h3>
+<p><b>Owner:</b> Ahmad</p>
+<p><b>Address:</b> Main Susan Road, Faisalabad, Pakistan</p>
+<p><b>Phone / WhatsApp:</b> 0301-9485263</p>
+<p><b>Timing:</b> 9 AM - 9 PM (Open 7 Days)</p>
+<p><b>Email:</b> ahmad@autovista.pk</p><br>
+<a class="btn" href="https://wa.me/923019485263">WhatsApp Ahmad Now</a>
+<a class="btn btn2" href="tel:+923019485263">Call Ahmad: 0301-9485263</a>
+</div>
+
+<footer>
+<h3>AUTOVISTA BY AHMAD</h3>
+<p>Your Trusted Car Dealer in Pakistan</p><br>
+<p>Home | Cars | Sell Car | About | Contact</p><br>
+<a href="https://wa.me/923019485263">WhatsApp</a> | <a href="tel:+923019485263">Call</a><br><br>
+<p style="font-size:12px;opacity:.7">© 2026 AutoVista by Ahmad - All Rights Reserved | Made by WebCraft By Us</p>
+</footer>
+
+<a class="float" href="https://wa.me/923019485263">💬 WhatsApp Ahmad</a>
+
 </body>
 </html>
